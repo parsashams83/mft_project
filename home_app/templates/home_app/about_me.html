@@ -1,0 +1,97 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <!-- استایل اصلی پروژه -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <style>
+        body {
+            background: #f7f7f7;
+            font-family: iranyekan, sans-serif;
+        }
+
+        /* صفحه وسط */
+        .about-wrapper {
+            width: 80%;
+            max-width: 1100px;
+            margin: 160px auto 80px;
+            background: white;
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.07);
+            line-height: 2.4;
+        }
+
+        .about-title {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .about-subtitle {
+            font-size: 22px;
+            opacity: 0.8;
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            margin-top: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .skills li {
+            font-size: 21px;
+            margin: 10px 0;
+        }
+
+        .footer-text {
+            margin-top: 40px;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .return-btn {
+            margin-top: 35px;
+            display: inline-block;
+            padding: 14px 34px;
+            background: #ff4a37;
+            border-radius: 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: .3s;
+        }
+        .return-btn:hover {
+            background: #e63a28;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- هدر اصلی سایت – دقیقاً بدون هیچ تغییری -->
+    {% include "blog/header.html" %}
+
+    <!-- محتوای صفحه -->
+    <div class="about-wrapper">
+        
+        <h1 class="about-title">پارسا شمس</h1>
+        <h2 class="about-subtitle">دانشجوی رشته مهندسی کامپیوتر</h2>
+
+        <h3 class="section-title">مدارک و تخصص‌ها</h3>
+        <ul class="skills">
+            <li>Python</li>
+            <li>Django</li>
+            <li>Network+</li>
+            <li>CCNA</li>
+        </ul>
+
+        <p class="footer-text">
+            تمامی دوره‌ها در مجتمع فنی تهران گذرانده شده است.
